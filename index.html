@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Padmasree Silks — A Handloom Heritage</title>
+    <meta name="description"
+        content="Padmasree Silks: Sarees woven with culture. Heirloom Kanchipuram, Banarasi, Tussar, Gadwal, and Handloom Cotton Silk sarees (demo showcase).">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Sticky Cream Header (appears smoothly after scrolling past the first screen) -->
+    <header id="sticky-header" class="site-header" aria-label="Primary navigation">
+        <div class="header-inner">
+            <a href="#first-screen" class="brand-lockup" data-nav="home">
+                <span class="brand-title">PADMASREE SILKS</span>
+                <span class="brand-sub">
+                    <span class="flourish" aria-hidden="true">~</span>
+                    A HANDLOOM HERITAGE
+                    <span class="flourish" aria-hidden="true">~</span>
+                </span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main menu">
+                <a href="#first-screen" class="nav-link active" data-nav="home">HOME</a>
+                <a href="#new-arrivals" class="nav-link" data-nav="new-arrivals">NEW ARRIVALS</a>
+                <div class="nav-dropdown">
+                    <a href="#categories" class="nav-link" data-nav="categories">CATEGORIES <span
+                            aria-hidden="true">▾</span></a>
+                    <div class="dropdown-menu" role="menu">
+                        <button type="button" data-filter-cat="Kanchipuram">Kanchipuram Silk</button>
+                        <button type="button" data-filter-cat="Banarasi">Banarasi Heritage</button>
+                        <button type="button" data-filter-cat="Tussar">Handloom Tussar</button>
+                        <button type="button" data-filter-cat="Gadwal">Vintage Gadwal</button>
+                        <button type="button" data-filter-cat="Handloom Cotton Silk">Handloom Cotton Silk</button>
+                    </div>
+                </div>
+                <a href="#shop-by-color" class="nav-link" data-nav="shop-by-color">SHOP BY COLOR</a>
+                <a href="#best-sellers" class="nav-link" data-nav="best-sellers">BEST SELLERS</a>
+                <a href="#our-story" class="nav-link" data-nav="our-story">OUR STORY</a>
+                <a href="#contact" class="nav-link" data-nav="contact">CONTACT</a>
+            </nav>
+
+            <div class="header-actions">
+                <button type="button" class="icon-btn" id="hdr-search" aria-label="Search sarees" title="Search sarees">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="m20 20-3.5-3.5" />
+                    </svg>
+                </button>
+                <button type="button" class="icon-btn" id="hdr-wishlist" aria-label="Wishlist" title="Wishlist">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M12 20.5s-7.5-4.7-9.5-9A5.4 5.4 0 0 1 12 6.4a5.4 5.4 0 0 1 9.5 5.1c-2 4.3-9.5 9-9.5 9Z" />
+                    </svg>
+                    <span class="badge" id="wishlist-count">0</span>
+                </button>
+                <button type="button" class="icon-btn" id="hdr-account" aria-label="Account and orders"
+                    title="Account &amp; Orders">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="8" r="4" />
+                        <path d="M4.5 20a7.5 7.5 0 0 1 15 0" />
+                    </svg>
+                </button>
+                <button type="button" class="icon-btn" id="hdr-cart" aria-label="Shopping bag" title="Shopping bag">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M6 8h12l1 12H5L6 8Z" />
+                        <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+                    </svg>
+                    <span class="badge" id="cart-count">0</span>
+                </button>
+                <button type="button" class="icon-btn mobile-menu-btn" id="hdr-menu" aria-label="Open menu"
+                    title="Menu">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round">
+                        <path d="M4 7h16M4 12h16M4 17h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+        <div class="mobile-drawer-panel" role="dialog" aria-label="Mobile menu">
+            <div class="mobile-drawer-head">
+                <div>
+                    <div class="brand-title">PADMASREE SILKS</div>
+                    <div class="brand-sub">A HANDLOOM HERITAGE</div>
+                </div>
+                <button type="button" class="close-btn" id="close-drawer" aria-label="Close menu">&times;</button>
+            </div>
+            <nav class="mobile-nav-links">
+                <a href="#first-screen" data-nav="home">Home</a>
+                <a href="#new-arrivals" data-nav="new-arrivals">New Arrivals</a>
+                <a href="#categories" data-nav="categories">Categories</a>
+                <a href="#shop-by-color" data-nav="shop-by-color">Shop by Color</a>
+                <a href="#best-sellers" data-nav="best-sellers">Best Sellers</a>
+                <a href="#catalog" data-nav="catalog">All 24 Royal Sarees</a>
+                <a href="#our-story" data-nav="our-story">Our Handloom Story</a>
+                <a href="#contact" data-nav="contact">Contact</a>
+            </nav>
+            <div class="mobile-drawer-actions">
+                <button type="button" class="pill-btn outline" id="drawer-wishlist">Wishlist (<span
+                        id="drawer-wishlist-count">0</span>)</button>
+                <button type="button" class="pill-btn" id="drawer-account">Account &amp; Orders</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FIRST SCREEN: Real HTML/CSS Hero over Full-Screen Background -->
+    <main id="first-screen" class="hero-stage">
+        <div class="petals-layer" aria-hidden="true">
+            <span class="petal"></span><span class="petal"></span><span class="petal"></span>
+            <span class="petal"></span><span class="petal"></span><span class="petal"></span>
+            <span class="petal"></span><span class="petal"></span><span class="petal"></span>
+            <span class="petal"></span><span class="petal"></span><span class="petal"></span>
+        </div>
+
+        <header class="hero-topbar" aria-label="Hero navigation">
+            <a href="#first-screen" class="hero-brand" data-nav="home">
+                <span class="hero-brand-title">PADMASREE SILKS</span>
+                <span class="hero-brand-sub">
+                    <span class="flourish" aria-hidden="true">~</span>
+                    A HANDLOOM HERITAGE
+                    <span class="flourish" aria-hidden="true">~</span>
+                </span>
+            </a>
+
+            <nav class="hero-nav" aria-label="Hero menu">
+                <a href="#first-screen" class="hero-nav-link active" data-nav="home">HOME</a>
+                <a href="#new-arrivals" class="hero-nav-link" data-nav="new-arrivals">NEW ARRIVALS</a>
+                <div class="nav-dropdown">
+                    <a href="#categories" class="hero-nav-link" data-nav="categories">CATEGORIES <span aria-hidden="true">▾</span></a>
+                    <div class="dropdown-menu dark-dropdown" role="menu">
+                        <button type="button" data-filter-cat="Kanchipuram">Kanchipuram Silk</button>
+                        <button type="button" data-filter-cat="Banarasi">Banarasi Heritage</button>
+                        <button type="button" data-filter-cat="Tussar">Handloom Tussar</button>
+                        <button type="button" data-filter-cat="Gadwal">Vintage Gadwal</button>
+                        <button type="button" data-filter-cat="Handloom Cotton Silk">Handloom Cotton Silk</button>
+                    </div>
+                </div>
+                <a href="#shop-by-color" class="hero-nav-link" data-nav="shop-by-color">SHOP BY COLOR</a>
+                <a href="#best-sellers" class="hero-nav-link" data-nav="best-sellers">BEST SELLERS</a>
+                <a href="#contact" class="hero-nav-link" data-nav="contact">CONTACT</a>
+            </nav>
+
+            <div class="hero-actions">
+                <button type="button" class="hero-icon-btn" id="hero-search-btn" aria-label="Search sarees" title="Search sarees">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                </button>
+                <button type="button" class="hero-icon-btn" id="hero-wishlist-btn" aria-label="Wishlist" title="Wishlist">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.7-9.5-9A5.4 5.4 0 0 1 12 6.4a5.4 5.4 0 0 1 9.5 5.1c-2 4.3-9.5 9-9.5 9Z"/></svg>
+                    <span class="badge" id="hero-wishlist-count">0</span>
+                </button>
+                <button type="button" class="hero-icon-btn" id="hero-account-btn" aria-label="Account and orders" title="Account &amp; Orders">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>
+                </button>
+                <button type="button" class="hero-icon-btn" id="hero-cart-btn" aria-label="Shopping bag" title="Shopping bag">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+                    <span class="badge" id="hero-cart-count">0</span>
+                </button>
+                <button type="button" class="hero-icon-btn hero-menu-btn" id="hero-menu-btn" aria-label="Open menu" title="Menu">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
+        </header>
+
+        <div class="hero-content-wrap">
+            <div class="hero-copy">
+                <p class="hero-eyebrow">SAREES WOVEN WITH</p>
+                <h1 class="hero-headline">CULTURE</h1>
+                <p class="hero-subtitle">HEIRLOOM DRAPES FOR MODERN STORIES</p>
+                <button type="button" class="hero-cta" id="hero-explore-btn">
+                    <span>EXPLORE THE COLLECTION</span>
+                    <span class="hero-cta-arrow" aria-hidden="true">&rarr;</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="hero-bottom-strip">
+            <span class="hero-strip-text">FINEST FABRICS &nbsp;&bull;&nbsp; HERITAGE CRAFTSMANSHIP &nbsp;&bull;&nbsp; TIMELESS ELEGANCE</span>
+            <span class="hero-strip-star" aria-hidden="true">&#10022;</span>
+        </div>
+    </main>
+
+    <!-- BELOW THE FIRST SCREEN: Cream, Maroon & Gold Heritage Design -->
+    <div class="heritage-canvas">
+        <!-- Floral & Mughal Arch Side Ornaments -->
+        <div class="side-arch side-arch-left" aria-hidden="true"></div>
+        <div class="side-arch side-arch-right" aria-hidden="true"></div>
+
+        <!-- 1. NEW ARRIVALS -->
+        <section id="new-arrivals" class="heritage-section">
+            <div class="section-heading">
+                <div class="ornament-row">
+                    <span class="ornament-line"></span>
+                    <span class="ornament-flourish" aria-hidden="true">&#10087;</span>
+                    <h2>NEW ARRIVALS</h2>
+                    <span class="ornament-flourish" aria-hidden="true">&#10087;</span>
+                    <span class="ornament-line"></span>
+                </div>
+                <p class="section-sub">Handcrafted masterpieces fresh from the heritage looms</p>
+            </div>
+            <div id="new-arrivals-grid" class="product-grid four-col"></div>
+            <div class="section-cta">
+                <button type="button" class="pill-btn outline" id="btn-view-new">VIEW ALL NEW ARRIVALS &rarr;</button>
+            </div>
+        </section>
+
+        <!-- 2. EXPLORE CATEGORIES -->
+        <section id="categories" class="heritage-section">
+            <div class="section-heading">
+                <div class="ornament-row">
+                    <span class="ornament-line"></span>
+                    <span class="ornament-flourish" aria-hidden="true">&#10087;</span>
+                    <h2>EXPLORE CATEGORIES</h2>
+                    <span class="ornament-flourish" aria-hidden="true">&#10087;</span>
+                    <span class="ornament-line"></span>
+                </div>
+                <p class="section-sub">Five timeless Indian handloom weaves curated for heirloom wardrobes</p>
+            </div>
+            <div id="categories-grid" class="categories-grid"></div>
+        </section>
+
+        <!-- 3. BEST SELLERS -->
+        <section id="best-sellers" class="heritage-section">
+            <div class="section-heading">
+                <div class="ornament-row">
+                    <span class="ornament-line"></span>
+                    <span class="ornament-flourish" aria-hidden="true">&#10087;</span>
+                    <h2>BEST SELLERS</h2>
+                    <span class="ornament-flourish" aria-hidden="true">&#10087;</span>
+                    <span class="ornament-line"></span>
+                </div>
+                <p class="section-sub">Most admired ceremonial drapes cherished by our patrons</p>
+            </div>
+            <div id="best-sellers-grid" class="product-grid four-col"></div>
+        </section>
+
+        <!-- 4. SHOP BY COLOR -->
+        <section id="shop-by-color" class="heritage-section">
+            <div class="section-heading">
+                <div class="ornament-row">
+                    <span class="ornament-line"></span>
+                    <span class="ornament-flourish" aria-hidden="true">&#10087;</span>
+                    <h2>SHOP BY COLOR</h2>
+                    <span class="ornament-flourish" aria-hidden="true">&#10087;</span>
+                    <span class="ornament-line"></span>
+                </div>
+                <p class="section-sub">Select a regal palette to filter the saree collection</p>
+            </div>
+            <div id="color-swatches" class="color-swatches"></div>
+        </section>
+
+        <!-- 5. FULL COLLECTION LISTING (Search, Filters, Sort, 24 Royal Sarees) -->
+        <section id="catalog" class="heritage-section">
+            <div class="section-heading">
+                <div class="ornament-row">
+                    <span class="ornament-line"></span>
+                    <span class="ornament-flourish" aria-hidden="true">&#10087;</span>
+                    <h2>THE ROYAL COLLECTION</h2>
+                    <span class="ornament-flourish" aria-hidden="true">&#10087;</span>
+                    <span class="ornament-line"></span>
+                </div>
+                <p class="section-sub">24 curated handloom sarees &bull; Demo prices &amp; demo ratings for showcase</p>
+            </div>
+
+            <div class="catalog-toolbar">
+                <div class="search-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="m20 20-3.5-3.5" />
+                    </svg>
+                    <input id="search-input" type="search" placeholder="Search by saree name, weave, colour, or zari..."
+                        aria-label="Search sarees">
+                </div>
+
+                <div class="filter-controls">
+                    <select id="filter-category" aria-label="Filter by weave">
+                        <option value="All">All Weaves</option>
+                        <option value="Kanchipuram">Kanchipuram</option>
+                        <option value="Banarasi">Banarasi</option>
+                        <option value="Tussar">Tussar</option>
+                        <option value="Gadwal">Gadwal</option>
+                        <option value="Handloom Cotton Silk">Handloom Cotton Silk</option>
+                    </select>
+
+                    <select id="filter-color" aria-label="Filter by colour">
+                        <option value="All">All Colours</option>
+                    </select>
+
+                    <select id="filter-price" aria-label="Filter by price">
+                        <option value="All">All Prices (Demo)</option>
+                        <option value="under15">Under ₹15,000</option>
+                        <option value="15to25">₹15,000 – ₹25,000</option>
+                        <option value="above25">Above ₹25,000</option>
+                    </select>
+
+                    <select id="sort-select" aria-label="Sort sarees">
+                        <option value="featured">Sort: Featured</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                        <option value="rating-desc">Rating: High to Low (Demo)</option>
+                        <option value="newest">Newest Arrivals</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="catalog-meta">
+                <div id="quick-tags" class="quick-tags" role="group" aria-label="Quick collection filters">
+                    <button type="button" class="tag-btn active" data-tag="all">All (24)</button>
+                    <button type="button" class="tag-btn" data-tag="new">New Arrivals</button>
+                    <button type="button" class="tag-btn" data-tag="best">Best Sellers</button>
+                    <button type="button" class="tag-btn" data-tag="instock">In Stock</button>
+                </div>
+                <div class="results-info">
+                    <span id="results-count">Showing 24 of 24 sarees</span>
+                    <button type="button" id="reset-filters" class="text-link">Reset Filters</button>
+                </div>
+            </div>
+
+            <div id="catalog-grid" class="product-grid four-col"></div>
+        </section>
+
+        <!-- 6. OUR HANDLOOM STORY -->
+        <section id="our-story" class="heritage-section">
+            <div class="section-heading">
+                <div class="ornament-row">
+                    <span class="ornament-line"></span>
+                    <span class="ornament-flourish" aria-hidden="true">&#10087;</span>
+                    <h2>OUR HANDLOOM STORY</h2>
+                    <span class="ornament-flourish" aria-hidden="true">&#10087;</span>
+                    <span class="ornament-line"></span>
+                </div>
+                <p class="section-sub">Three generations of devotion to India's living loom traditions</p>
+            </div>
+
+            <div class="story-card">
+                <div class="story-quote">
+                    &ldquo;Every Padmasree drape carries the rhythm of the wooden shuttle, the patience of master
+                    artisans, and the quiet grandeur of temple architecture.&rdquo;
+                </div>
+                <div class="story-pillars">
+                    <div class="pillar">
+                        <span class="pillar-num">01</span>
+                        <h3>Master Weaver Clusters</h3>
+                        <p>Woven on traditional pit looms and throw-shuttle looms across Kanchipuram, Varanasi,
+                            Bhagalpur, and Gadwal.</p>
+                    </div>
+                    <div class="pillar">
+                        <span class="pillar-num">02</span>
+                        <h3>Pure Silk &amp; Tested Zari</h3>
+                        <p>Rich mulberry and wild tussar yarns paired with antique gold-dipped and silver-core zari
+                            borders built to endure generations.</p>
+                    </div>
+                    <div class="pillar">
+                        <span class="pillar-num">03</span>
+                        <h3>Heirloom Craftsmanship</h3>
+                        <p>From korvai temple borders to kadhua floral jaal, each saree is finished with hand-knotted
+                            tassels and a matching blouse piece.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CONTACT -->
+        <section id="contact" class="heritage-section">
+            <div class="section-heading">
+                <div class="ornament-row">
+                    <span class="ornament-line"></span>
+                    <span class="ornament-flourish" aria-hidden="true">&#10087;</span>
+                    <h2>CONTACT &amp; ATELIER</h2>
+                    <span class="ornament-flourish" aria-hidden="true">&#10087;</span>
+                    <span class="ornament-line"></span>
+                </div>
+                <p class="section-sub">Visit our heritage salon or send a demo styling inquiry</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <h3>Padmasree Silks Salon</h3>
+                    <p>142 Luz Church Road, Mylapore, Chennai 600004 (Demo Address)</p>
+                    <p><strong>Hours:</strong> Tuesday – Sunday, 10:30 AM – 8:00 PM</p>
+                    <p><strong>Concierge:</strong> +91 44 0000 1947 (Demo)</p>
+                    <p><strong>Email:</strong> concierge@padmasreesilks.demo</p>
+                    <p class="demo-disclaimer">This is an offline demonstration website. No messages or orders are
+                        transmitted.</p>
+                </div>
+
+                <form id="contact-form" class="contact-form-card">
+                    <h3>Request Bridal or Styling Consultation (Demo)</h3>
+                    <div class="form-row">
+                        <input type="text" id="contact-name" required placeholder="Your Name">
+                        <input type="email" id="contact-email" required placeholder="Email Address">
+                    </div>
+                    <textarea id="contact-msg" rows="3" required
+                        placeholder="Tell us which weave or occasion you are looking for..."></textarea>
+                    <button type="submit" class="pill-btn">SEND DEMO INQUIRY</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <div class="brand-title">PADMASREE SILKS</div>
+                    <div class="brand-sub">A HANDLOOM HERITAGE</div>
+                    <p>Celebrating timeless Indian handloom sarees — Kanchipuram, Banarasi, Tussar, Gadwal &amp; Cotton
+                        Silk.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Collections</h4>
+                    <a href="#new-arrivals">New Arrivals</a>
+                    <a href="#categories">Categories</a>
+                    <a href="#best-sellers">Best Sellers</a>
+                    <a href="#shop-by-color">Shop by Color</a>
+                    <a href="#catalog">All 24 Sarees</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Patron Services (Demo)</h4>
+                    <button type="button" class="footer-link-btn" id="ftr-account">Sign In / My Orders</button>
+                    <button type="button" class="footer-link-btn" id="ftr-wishlist">Wishlist</button>
+                    <button type="button" class="footer-link-btn" id="ftr-cart">Shopping Bag</button>
+                    <a href="#our-story">Our Handloom Story</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                Demo website &bull; All prices, ratings, and stock are for demonstration only. No real payment is taken
+                and nothing is sent anywhere.
+            </div>
+        </footer>
+    </div>
+
+    <!-- Floating Bag Button -->
+    <button type="button" id="floating-bag" class="floating-bag" aria-label="Open shopping bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 8h12l1 12H5L6 8Z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+        </svg>
+        <span>Bag (<span id="floating-bag-count">0</span>)</span>
+    </button>
+
+    <!-- Unified Heritage Modal / Dialog -->
+    <dialog id="app-dialog" class="heritage-dialog" aria-labelledby="dialog-title"></dialog>
+
+    <!-- Status Toast -->
+    <p id="note" role="status" aria-live="polite"></p>
+
+    <!-- WELCOME SCREEN (Unchanged Three.js Saree Curtain) -->
+    <div id="in" role="button" tabindex="0" aria-label="Enter Padmasree Silks"><canvas></canvas></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
